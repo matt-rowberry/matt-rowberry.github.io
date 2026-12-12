@@ -1,0 +1,13 @@
+/* Light touches only; refine once the words are settled. */
+
+body {
+  font-weight: 300;
+}
+
+.quarto-title .subtitle {
+  font-style: italic;
+}
+
+dl dt {
+  margin-top: 0.75em;
+}

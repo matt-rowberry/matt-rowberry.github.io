@@ -1,0 +1,79 @@
+[
+  {
+    "objectID": "research/radon.html",
+    "href": "research/radon.html",
+    "title": "Cave radon",
+    "section": "",
+    "text": "Records of radon in caves are dominated by each cave’s ventilation regime. I aim to understand exactly what drives it and what else the records contain. With partners at the Slovak Academy of Sciences I work across a network of caves in the Bohemian Massif and the Western Carpathians where radon is monitored alongside cave climate and fault displacement. No two of these caves breathe in the same way while the three types of detector used across the network can record the same air differently. Only once each regime is understood can radon be read as a tracer of gas moving through the rock or as a guide to the dose received underground."
+  },
+  {
+    "objectID": "research/radon.html#outputs",
+    "href": "research/radon.html#outputs",
+    "title": "Cave radon",
+    "section": "Outputs",
+    "text": "Outputs\n\n\nProject starting January 2027. Harmonised monitoring and interpretation of cave radon dynamics in karst systems across Central Europe. Czech Academy of Sciences and Slovak Academy of Sciences, Mobility Plus."
+  },
+  {
+    "objectID": "research/airflow.html",
+    "href": "research/airflow.html",
+    "title": "Cave airflow",
+    "section": "",
+    "text": "Records of airflow through cave entrances reflect atmospheric forcing and the movement of visitors. I aim to understand exactly what they reveal about the cave beyond. With partners at the British Cave Science Centre I analyse open data from the show cave of Poole’s Cavern in the Peak District where airflow through its single entrance has been recorded since 2018. Much of the flow is too gentle to measure with confidence while every sensor has its own drift and quirks. Only once each forcing is understood can the airflow be read as a measure of how saturated the surrounding karst is or as a guide to how visitors disturb it."
+  },
+  {
+    "objectID": "research/airflow.html#outputs",
+    "href": "research/airflow.html#outputs",
+    "title": "Cave airflow",
+    "section": "Outputs",
+    "text": "Outputs\n\n\nRowberry M, Gunn J, Smith A 2026. Hidden thermal signatures reveal the microclimatic influence of scheduled cave tourism. International Journal of Speleology 55(3) ijs2630. doi:10.5038/1827-806X.ijs2630 · Code and data\nRowberry M, Gunn J 2022. Atmospheric pressure anomalies at the British Cave Science Centre triggered by catastrophic volcanic eruption in Tonga on 15 January 2022. Cave and Karst Science 49 14–18."
+  },
+  {
+    "objectID": "research/airflow.html#other-work-at-pooles-cavern",
+    "href": "research/airflow.html#other-work-at-pooles-cavern",
+    "title": "Cave airflow",
+    "section": "Other work at Poole’s Cavern",
+    "text": "Other work at Poole’s Cavern\n\nRowberry M, Trčka T, Mikluš V 2023. Portable muon detectors tested in the British Cave Science Centre. Cave and Karst Science 50 113–118.\nRowberry M, Frontera C, Baroň I, Kučera J, Křivánek L, Martí X 2020. A novel positioning system for three dimensional fracture displacement monitoring in the British Cave Science Centre, Poole’s Cavern, Buxton, Derbyshire. Cave and Karst Science 47 146–152."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Matt Rowberry",
+    "section": "",
+    "text": "Since 2010 I have been a research scientist in the Department of Engineering Geology at the Institute of Rock Structure and Mechanics, Czech Academy of Sciences, in Prague.\nI study the mechanics of active faults and the dynamics of cave atmospheres. In each case I combine physical models with time series analysis to separate these processes from everything else the records contain."
+  },
+  {
+    "objectID": "index.html#current-research",
+    "href": "index.html#current-research",
+    "title": "Matt Rowberry",
+    "section": "Current research",
+    "text": "Current research\n\nActive faults\n\nModelling heat transfer in surface creepmeters on active faults\n\nCave radon\n\nSeparating ventilation and other drivers of cave radon\n\nCave airflow\n\nInferring how much air karst holds from cave entrance airflow"
+  },
+  {
+    "objectID": "earlier.html",
+    "href": "earlier.html",
+    "title": "Earlier research",
+    "section": "",
+    "text": "My background is in tectonic geomorphology. My BSc thesis examined climatic and tectonic controls on badland development in southern Spain. My PhD reconstructed the tectonic and geomorphological evolution of Wales since the opening of the North Atlantic. As a postdoc I applied the same methods to southern Africa since the breakup of Gondwana."
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Selected publications related to my current research. My full record is on ORCID and Google Scholar.\n\n\nRowberry, Matt, Carlos Frontera, Ivo Baroň, Jan Kučera, Lubomír Křivánek, and Xavi Martí. 2020. “A Novel Positioning System for Three Dimensional Fracture Displacement Monitoring in the British Cave Science Centre, Poole’s Cavern, Buxton, Derbyshire.” Cave and Karst Science 47: 146–52.\n\n\nRowberry, Matt, and John Gunn. 2022. “Atmospheric Pressure Anomalies at the British Cave Science Centre Triggered by Catastrophic Volcanic Eruption in Tonga on 15 January 2022.” Cave and Karst Science 49: 14–18.\n\n\nRowberry, Matt, John Gunn, and Andrew Smith. 2026. “Hidden Thermal Signatures Reveal the Microclimatic Influence of Scheduled Cave Tourism.” International Journal of Speleology 55 (3): ijs2630. https://doi.org/10.5038/1827-806X.ijs2630.\n\n\nRowberry, Matt, Tomáš Trčka, and Vladimír Mikluš. 2023. “Portable Muon Detectors Tested in the British Cave Science Centre.” Cave and Karst Science 50: 113–18."
+  },
+  {
+    "objectID": "research/faults.html",
+    "href": "research/faults.html",
+    "title": "Active faults",
+    "section": "",
+    "text": "Records from creeping faults are dominated by expansion and contraction as temperatures rise and fall. I aim to understand exactly how each part of the system responds. With partners at Academia Sinica I am building comprehensive heat transfer models of three creepmeters on the Chihshang fault in eastern Taiwan. These creepmeters stand at the surface rather than underground so a single day’s thermal movement can equal several weeks of creep while the friction between their parts changes with every maintenance visit. Only once each response is understood can the records be read as a measure of how the fault moves over hours to days or as a check on the health of the instruments."
+  },
+  {
+    "objectID": "research/faults.html#outputs",
+    "href": "research/faults.html#outputs",
+    "title": "Active faults",
+    "section": "Outputs",
+    "text": "Outputs\n\n\nIn preparation. Heat transfer models of the Chinyuan creepmeters on the Chihshang fault."
+  }
+]
