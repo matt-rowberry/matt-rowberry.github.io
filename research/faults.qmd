@@ -1,0 +1,11 @@
+---
+title: "Active faults"
+---
+
+Records from creeping faults are dominated by expansion and contraction as temperatures rise and fall. I aim to understand exactly how each part of the system responds. With partners at Academia Sinica I am building comprehensive heat transfer models of three creepmeters on the Chihshang fault in eastern Taiwan. These creepmeters stand at the surface rather than underground so a single day's thermal movement can equal several weeks of creep while the friction between their parts changes with every maintenance visit. Only once each response is understood can the records be read as a measure of how the fault moves over hours to days or as a check on the health of the instruments.
+
+## Outputs
+
+<!-- Add papers, code and data as they appear. One line each, newest first. -->
+
+- *In preparation.* Heat transfer models of the Chinyuan creepmeters on the Chihshang fault.

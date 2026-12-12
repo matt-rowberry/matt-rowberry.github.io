@@ -1,0 +1,7 @@
+---
+title: "Earlier research"
+---
+
+My background is in tectonic geomorphology. My BSc thesis examined climatic and tectonic controls on badland development in southern Spain. My PhD reconstructed the tectonic and geomorphological evolution of Wales since the opening of the North Atlantic. As a postdoc I applied the same methods to southern Africa since the breakup of Gondwana.
+
+<!-- Add a sentence on how this background leads to the current work, and a short list of key earlier papers. -->

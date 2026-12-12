@@ -1,0 +1,36 @@
+---
+title: "Matt Rowberry"
+subtitle: "Recovering hidden behaviour from records shaped by instruments and their environment"
+image: images/profile.jpg
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: rounded
+  links:
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/0000-0003-1300-437X
+    - text: ResearchGate
+      href: https://www.researchgate.net/profile/Matt-Rowberry
+    - icon: github
+      text: GitHub
+      href: https://github.com/matt-rowberry
+    - icon: envelope
+      text: Email
+      href: mailto:rowberry@irsm.cas.cz
+---
+
+Since 2010 I have been a research scientist in the Department of Engineering Geology at the Institute of Rock Structure and Mechanics, Czech Academy of Sciences, in Prague.
+
+I study the mechanics of active faults and the dynamics of cave atmospheres. In each case I combine physical models with time series analysis to separate these processes from everything else the records contain.
+
+## Current research
+
+[**Active faults**](research/faults.qmd)
+: Modelling heat transfer in surface creepmeters on active faults
+
+[**Cave radon**](research/radon.qmd)
+: Separating ventilation and other drivers of cave radon
+
+[**Cave airflow**](research/airflow.qmd)
+: Inferring how much air karst holds from cave entrance airflow

@@ -1,0 +1,41 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Matt Rowberry"
+  site-url: "https://matt-rowberry.github.io"
+  description: "Recovering hidden behaviour from records shaped by instruments and their environment"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - text: Research
+        menu:
+          - href: research/faults.qmd
+            text: Active faults
+          - href: research/radon.qmd
+            text: Cave radon
+          - href: research/airflow.qmd
+            text: Cave airflow
+      - href: publications.qmd
+        text: Publications
+      - href: earlier.qmd
+        text: Earlier research
+    right:
+      - icon: github
+        href: https://github.com/matt-rowberry
+        aria-label: GitHub
+      - icon: envelope
+        href: mailto:rowberry@irsm.cas.cz
+        aria-label: Email
+  page-footer:
+    left: "© 2026 Matt Rowberry"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    google-scholar: true

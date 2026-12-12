@@ -1,0 +1,17 @@
+---
+title: "Cave airflow"
+---
+
+Records of airflow through cave entrances reflect atmospheric forcing and the movement of visitors. I aim to understand exactly what they reveal about the cave beyond. With partners at the British Cave Science Centre I analyse open data from the show cave of Poole's Cavern in the Peak District where airflow through its single entrance has been recorded since 2018. Much of the flow is too gentle to measure with confidence while every sensor has its own drift and quirks. Only once each forcing is understood can the airflow be read as a measure of how saturated the surrounding karst is or as a guide to how visitors disturb it.
+
+## Outputs
+
+<!-- Add papers, code and data as they appear. One line each, newest first. -->
+
+- Rowberry M, Gunn J, Smith A 2026. Hidden thermal signatures reveal the microclimatic influence of scheduled cave tourism. *International Journal of Speleology* 55(3) ijs2630. [doi:10.5038/1827-806X.ijs2630](https://doi.org/10.5038/1827-806X.ijs2630) · [Code and data](https://doi.org/10.5281/zenodo.23187186)
+- Rowberry M, Gunn J 2022. Atmospheric pressure anomalies at the British Cave Science Centre triggered by catastrophic volcanic eruption in Tonga on 15 January 2022. *Cave and Karst Science* 49 14–18.
+
+## Other work at Poole's Cavern
+
+- Rowberry M, Trčka T, Mikluš V 2023. Portable muon detectors tested in the British Cave Science Centre. *Cave and Karst Science* 50 113–118.
+- Rowberry M, Frontera C, Baroň I, Kučera J, Křivánek L, Martí X 2020. A novel positioning system for three dimensional fracture displacement monitoring in the British Cave Science Centre, Poole's Cavern, Buxton, Derbyshire. *Cave and Karst Science* 47 146–152.

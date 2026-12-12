@@ -1,0 +1,11 @@
+---
+title: "Cave radon"
+---
+
+Records of radon in caves are dominated by each cave's ventilation regime. I aim to understand exactly what drives it and what else the records contain. With partners at the Slovak Academy of Sciences I work across a network of caves in the Bohemian Massif and the Western Carpathians where radon is monitored alongside cave climate and fault displacement. No two of these caves breathe in the same way while the three types of detector used across the network can record the same air differently. Only once each regime is understood can radon be read as a tracer of gas moving through the rock or as a guide to the dose received underground.
+
+## Outputs
+
+<!-- Add papers, code and data as they appear. One line each, newest first. -->
+
+- *Project starting January 2027.* Harmonised monitoring and interpretation of cave radon dynamics in karst systems across Central Europe. Czech Academy of Sciences and Slovak Academy of Sciences, Mobility Plus.
